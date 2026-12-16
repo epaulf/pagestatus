@@ -42,7 +42,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 601,
+      "2026-12-16": 659,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -415,11 +415,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.bradescard.com.mx.ico",
     "slug": "bradescard-site-mx",
     "status": "down",
-    "uptime": "99.66%",
-    "uptimeDay": "54.43%",
-    "uptimeWeek": "89.19%",
-    "uptimeMonth": "96.01%",
-    "uptimeYear": "99.67%",
+    "uptime": "99.65%",
+    "uptimeDay": "50.41%",
+    "uptimeWeek": "88.61%",
+    "uptimeMonth": "95.88%",
+    "uptimeYear": "99.66%",
     "time": 582,
     "timeDay": 195,
     "timeWeek": 379,
@@ -429,7 +429,7 @@
       "2026-12-03": 243,
       "2026-12-04": 415,
       "2026-12-10": 434,
-      "2026-12-16": 195,
+      "2026-12-16": 253,
       "2026-12-15": 461
     }
   }
