@@ -31,7 +31,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/epaul.dev.ico",
     "slug": "paul-web",
     "status": "down",
-    "uptime": "65.56%",
+    "uptime": "65.55%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -42,7 +42,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 895,
+      "2026-12-24": 1230,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -414,17 +414,17 @@
     "url": "https://www.bradescard.com.mx",
     "icon": "https://icons.duckduckgo.com/ip3/www.bradescard.com.mx.ico",
     "slug": "bradescard-site-mx",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "82.31%",
-    "uptimeWeek": "90.88%",
-    "uptimeMonth": "92.22%",
-    "uptimeYear": "99.35%",
-    "time": 568,
-    "timeDay": 125,
-    "timeWeek": 377,
-    "timeMonth": 466,
-    "timeYear": 595,
+    "status": "up",
+    "uptime": "99.58%",
+    "uptimeDay": "59.06%",
+    "uptimeWeek": "87.55%",
+    "uptimeMonth": "91.46%",
+    "uptimeYear": "99.29%",
+    "time": 569,
+    "timeDay": 285,
+    "timeWeek": 403,
+    "timeMonth": 473,
+    "timeYear": 596,
     "dailyMinutesDown": {
       "2026-12-03": 243,
       "2026-12-04": 415,
@@ -434,7 +434,7 @@
       "2026-12-19": 252,
       "2026-12-20": 304,
       "2026-12-22": 109,
-      "2026-12-24": 255
+      "2026-12-24": 590
     }
   }
 ]
